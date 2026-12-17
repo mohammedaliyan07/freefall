@@ -1,0 +1,6 @@
+# Development / test extras
+# pip install -r requirements-dev.txt
+-r requirements.txt
+
+pytest>=8.0
+werkzeug>=3.0        # local mock server in tests/test_stream_mock.py

@@ -1,0 +1,17 @@
+# Freefall for Windows - runtime dependencies
+# Install with:  pip install -r requirements.txt
+# (Python 3.10+)
+
+PySide6>=6.6
+requests>=2.31
+mss>=9.0
+Pillow>=10.0
+pynput>=1.7.6
+PyAutoGUI>=0.9.54
+sounddevice>=0.4.6
+numpy>=1.24
+keyring>=24.0
+
+# Optional: spoken replies (Settings > Voice). Without it, replies stay
+# written on screen, like the macOS app's default.
+# pyttsx3>=3.0
